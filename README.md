@@ -123,11 +123,11 @@ Final checkpointed model results will be recorded here after final verification.
 
 | Metric | Final Result |
 |---|---|
-| Selected architecture | Model 1/Model 2 |
-| Best validation accuracy | [Update] |
-| Test accuracy | [Update] |
-| Test loss | [Update] |
-| Macro F1-score | [Update] |
+| Selected architecture | Model 2-3 Convolutional Blocks |
+| Best validation accuracy | 91.68% |
+| Test accuracy | 91.26@ |
+| Test loss | 0.2535 |
+| Macro F1-score | To be added |
 
 ## Project Results and Visualizations
 
