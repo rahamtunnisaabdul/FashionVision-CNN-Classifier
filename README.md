@@ -123,7 +123,7 @@ Final checkpointed model results will be recorded here after final verification.
 
 | Metric | Final Result |
 |---|---|
-| Selected architecture | [Update] |
+| Selected architecture | Model 1/Model 2 |
 | Best validation accuracy | [Update] |
 | Test accuracy | [Update] |
 | Test loss | [Update] |
@@ -131,7 +131,7 @@ Final checkpointed model results will be recorded here after final verification.
 
 ## Project Results and Visualizations
 
-The `results/` directory contains:
+The repository includes:
 
 - Training and validation accuracy curves.
 - Training and validation loss curves.
