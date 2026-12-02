@@ -1,0 +1,12 @@
+{
+    "project": "FashionVision",
+    "dataset": "Fashion-MNIST",
+    "classes": 10,
+    "training_samples": 48000,
+    "validation_samples": 12000,
+    "testing_samples": 10000,
+    "selected_model": "Model 2",
+    "test_accuracy": 0.9126,
+    "test_accuracy_percentage": 91.26,
+    "test_loss": 0.2535
+}

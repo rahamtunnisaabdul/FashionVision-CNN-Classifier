@@ -1,0 +1,3 @@
+Model,Architecture,Best Validation Accuracy (%),Selected
+Model 1,2 Convolution Blocks,90.94,False
+Model 2,3 Convolution Blocks,91.68,True
