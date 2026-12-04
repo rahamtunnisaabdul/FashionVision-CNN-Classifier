@@ -119,15 +119,13 @@ Implemented an individual-image prediction function to identify clothing categor
 
 ## Model Performance
 
-Final checkpointed model results will be recorded here after final verification.
-
 | Metric | Final Result |
 |---|---|
 | Selected architecture | Model 2-3 Convolutional Blocks |
 | Best validation accuracy | 91.68% |
-| Test accuracy | 91.26@ |
+| Test accuracy | 91.26% |
 | Test loss | 0.2535 |
-| Macro F1-score | To be added |
+| Macro F1-score | 91.24% |
 
 ## Project Results and Visualizations
 
